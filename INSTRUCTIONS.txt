@@ -1,0 +1,85 @@
+CONTACT LOCATION FILTER — How To Get The App Running
+=====================================================
+
+There are two people in this process:
+
+  • YOU (the person building it once)
+  • THE END USER (the non-technical person who just wants to use it)
+
+You only have to do the build step ONCE. After that the end user gets a
+single file they double-click. They never need Python or anything else.
+
+
+--------------------------------------------------------------------
+PART A — FOR YOU (build the app once)
+--------------------------------------------------------------------
+
+You need a Windows PC for this part. Do it once.
+
+1. Install Python (only on YOUR build PC):
+   - Go to  https://www.python.org/downloads/
+   - Download and run the installer.
+   - IMPORTANT: on the first screen, tick the checkbox
+     "Add Python to PATH", then click Install.
+
+2. Put these two files in the same folder:
+       contact_location_filter.py
+       BUILD_EXE.bat
+
+3. Double-click  BUILD_EXE.bat
+   A black window opens and does everything automatically.
+   Wait until it says "SUCCESS" (about 1–2 minutes).
+
+4. Open the new "dist" folder that appears.
+   Inside is your finished app:
+       ContactLocationFilter.exe
+
+That .exe is the whole program in one file.
+
+
+--------------------------------------------------------------------
+PART B — FOR THE END USER (the easy part)
+--------------------------------------------------------------------
+
+Just give them the single file:  ContactLocationFilter.exe
+
+They:
+   • Copy it anywhere (Desktop is fine).
+   • Double-click it to open.
+   • No installation, no Python, nothing to set up.
+
+NOTE: The first time they open it, Windows may show a blue
+"Windows protected your PC" box (because the file isn't signed).
+Tell them to click "More info" then "Run anyway". This is normal
+for homemade apps and only happens once.
+
+
+--------------------------------------------------------------------
+HOW THE END USER USES THE APP
+--------------------------------------------------------------------
+
+1. EXPORT CONTACTS FROM THE PHONE
+   On the Android phone, open Contacts:
+       Menu  ->  Settings/Manage contacts  ->  Export  ->
+       Export to .vcf file
+   This creates a file ending in ".vcf".
+   Copy that file to the PC (email it to yourself, USB cable,
+   Google Drive, etc.).
+
+2. OPEN THE APP and click "Browse..." to pick the .vcf file,
+   then click "Load Contacts".
+
+3. TYPE LOCATION NAMES in the big box (one per line), e.g.:
+       Islamabad
+       Rawalpindi
+       Lahore
+   These are matched against the contact names.
+
+4. Click "Filter & Sort".
+   The matching contacts appear in the table, sorted neatly.
+
+5. Optional: click "Export CSV" to save the results as a
+   spreadsheet file you can open in Excel.
+
+   - "Show All" clears the filter and shows everyone again.
+   - Click any column heading to sort by that column.
